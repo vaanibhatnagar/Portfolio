@@ -4,6 +4,11 @@ A journal on a desk. The home page writes my name, pulls back to the open spread
 
 React 19 + TypeScript, bundled with esbuild. It builds to static files you can host anywhere.
 
+## Look at it without installing anything
+
+Open `preview/index.html` by double-clicking it. It's a prebuilt copy of the site, so no npm, no server.
+(Fonts load from Google, so be online.) Claude rebuilds `preview/` whenever the site changes.
+
 ## Run it
 
 ```bash
